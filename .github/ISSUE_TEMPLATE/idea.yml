@@ -1,0 +1,20 @@
+name: 💡 Suggest an idea
+description: An island, a ship, a creature, a tool, something to make simpler.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: English or French, as you like.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it change for you, when you play?
+  - type: textarea
+    id: pictures
+    attributes:
+      label: A drawing, a picture?

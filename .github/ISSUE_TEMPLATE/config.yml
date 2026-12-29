@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 FAQ
+    url: https://wiliku-legend.com/faq.html
+    about: Installing, updating, saved worlds, a slow game… the answer may already be there.
+  - name: 🧭 Player’s guide
+    url: https://wiliku-legend.com/guide.html
+    about: The controls, the ship, the crew, the villages, the night.
+  - name: ⛵ Discussions
+    url: https://github.com/dakitodev/wiliku-legend/discussions
+    about: Show your ship, share a tip, talk with the other sailors.

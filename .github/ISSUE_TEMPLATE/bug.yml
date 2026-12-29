@@ -1,0 +1,53 @@
+name: 🐛 Report a bug
+description: Something is broken, looks wrong, or the game closed by itself.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time! English or French, as you like. This page is public: please leave out anything private.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you play?
+      options:
+        - Windows
+        - Linux
+        - Browser, on a computer
+        - Browser or app, on a phone or tablet
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: It is written on the game’s first screen.
+      placeholder: 1.0.0-beta.3
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: |
+        1. I took the helm at night
+        2. I pressed …
+        3. The ship …
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots, journal
+      description: Drag your pictures here (F2 takes one in the game). If the game closed by itself, add journal.txt, next to your worlds. Read it first, it can show the name of a folder on your computer.
+  - type: input
+    id: machine
+    attributes:
+      label: Your computer or phone
+      placeholder: Windows 11, GeForce RTX 3060 · or · iPhone 15, Safari
