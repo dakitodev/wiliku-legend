@@ -13,7 +13,7 @@ trade with the peoples of the sea, and get home before nightfall.
 
 <a href="https://ko-fi.com/wilikulegend"><img src="images/kofi.png" alt="Buy us a coffee, on Ko-fi" height="72"></a>
 
-**Free** · single-player · Windows, Linux and your browser · beta 3, in English
+**Free** · single-player · Windows, Linux and your browser · beta 4, in English
 
 [Website](https://wiliku-legend.com) · [Player’s guide](https://wiliku-legend.com/guide.html) · [News](https://wiliku-legend.com/news.html) · [Music](https://wiliku-legend.com/music.html) · [FAQ](https://wiliku-legend.com/faq.html) · [Discussions](https://github.com/dakitodev/wiliku-legend/discussions) · [Buy us a coffee](https://ko-fi.com/wilikulegend)
 
