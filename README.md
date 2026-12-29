@@ -11,6 +11,8 @@ trade with the peoples of the sea, and get home before nightfall.
 <a href="https://wiliku-legend.com/download.html"><img src="images/download.png" alt="Download the beta" height="48"></a>&nbsp;&nbsp;
 <a href="https://github.com/dakitodev/wiliku-legend/issues/new/choose"><img src="images/support.png" alt="Get help" height="48"></a>
 
+<a href="https://ko-fi.com/wilikulegend"><img src="images/kofi.png" alt="Buy us a coffee, on Ko-fi" height="72"></a>
+
 **Free** · single-player · Windows, Linux and your browser · beta 3, in English
 
 [Website](https://wiliku-legend.com) · [Player’s guide](https://wiliku-legend.com/guide.html) · [News](https://wiliku-legend.com/news.html) · [Music](https://wiliku-legend.com/music.html) · [FAQ](https://wiliku-legend.com/faq.html) · [Discussions](https://github.com/dakitodev/wiliku-legend/discussions) · [Buy us a coffee](https://ko-fi.com/wilikulegend)
@@ -121,7 +123,13 @@ The [FAQ](https://wiliku-legend.com/faq.html) already answers the most common qu
 
 ## Support the game
 
-Wiliku Legend is free for everyone, and it stays free. If you like it, you can [buy us a coffee on Ko-fi](https://ko-fi.com/wilikulegend) ☕: it helps pay for online multiplayer, the server, a signed Windows version, and new islands.
+Wiliku Legend is free for everyone, and it stays free. If you like it, you can [buy us a coffee on Ko-fi](https://ko-fi.com/wilikulegend): it helps pay for online multiplayer, the server, a signed Windows version, and new islands. Supporters who wish it are thanked by name [on the website](https://wiliku-legend.com/support.html).
+
+<div align="center">
+
+<a href="https://ko-fi.com/wilikulegend"><img src="images/kofi.png" alt="Buy us a coffee, on Ko-fi" height="72"></a>
+
+</div>
 
 ## What comes next
 
