@@ -13,7 +13,7 @@ trade with the peoples of the sea, and get home before nightfall.
 
 **Free** · single-player · Windows, Linux and your browser · beta 3, in English
 
-[Website](https://wiliku-legend.com) · [Player’s guide](https://wiliku-legend.com/guide.html) · [News](https://wiliku-legend.com/news.html) · [Music](https://wiliku-legend.com/music.html) · [FAQ](https://wiliku-legend.com/faq.html) · [Discussions](https://github.com/dakitodev/wiliku-legend/discussions)
+[Website](https://wiliku-legend.com) · [Player’s guide](https://wiliku-legend.com/guide.html) · [News](https://wiliku-legend.com/news.html) · [Music](https://wiliku-legend.com/music.html) · [FAQ](https://wiliku-legend.com/faq.html) · [Discussions](https://github.com/dakitodev/wiliku-legend/discussions) · [Buy us a coffee](https://ko-fi.com/wilikulegend)
 
 </div>
 
@@ -118,6 +118,10 @@ This page is the game’s support desk. No question is too small.
 | ⛵ **Look at my ship!** | [Show it to everyone](https://github.com/dakitodev/wiliku-legend/discussions) |
 
 The [FAQ](https://wiliku-legend.com/faq.html) already answers the most common questions. To hear about new versions, click **Watch**, then **Custom**, then **Releases**, at the top of this page.
+
+## Support the game
+
+Wiliku Legend is free for everyone, and it stays free. If you like it, you can [buy us a coffee on Ko-fi](https://ko-fi.com/wilikulegend) ☕: it helps pay for online multiplayer, the server, a signed Windows version, and new islands.
 
 ## What comes next
 
